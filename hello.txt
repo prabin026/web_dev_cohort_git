@@ -1,3 +1,15 @@
 hello i am pd.
 hello i am nishan.
 helli i am pranish.
+
+#student count feature {
+
+    sudo code .....
+    return count ;
+
+}
+student count feature{
+    count should be greater than zero 
+}
+
+
