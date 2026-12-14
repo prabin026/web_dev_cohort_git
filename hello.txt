@@ -22,3 +22,9 @@ student count feature{
 
 }
 
+student housing feature(500){
+    // calling funcion to divide 500 students into four houses
+    
+}
+
+
