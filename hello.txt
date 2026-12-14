@@ -13,3 +13,12 @@ student count feature{
 }
 
 
+#student housing feature {
+      //divie students into four houses i.e "red" "green" "blue " and "yellow"
+
+      sudo code .....
+
+
+
+}
+
