@@ -29,5 +29,10 @@ student housing feature(500){
 
 //new feature in feat/b branch .
 
+#feature for finding which house an student belongs to {
+
+    sudo code ...
+    return house.
+}
 
 
