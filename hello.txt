@@ -13,3 +13,26 @@ student count feature{
 }
 
 
+#student housing feature {
+      //divie students into four houses i.e "red" "green" "blue " and "yellow"
+
+      sudo code .....
+
+
+
+}
+
+student housing feature(500){
+    // calling funcion to divide 500 students into four houses
+    
+}
+
+//new feature in feat/b branch .
+
+#feature for finding which house an student belongs to {
+
+    sudo code ...
+    return house.
+}
+
+
