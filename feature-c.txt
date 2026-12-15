@@ -13,3 +13,10 @@
 
 
 }
+
+#feature for sending studnets  noticies {
+    sudo codes ..
+
+
+
+}
