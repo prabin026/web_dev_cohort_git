@@ -1,0 +1,22 @@
+#feature for listing students who paid their tuition fees {
+
+    sudo code ..
+    reurn list ;
+
+
+}
+
+#feature for seding notification to students who has not paid their tuition fees {
+    sudo codes ....
+
+    sent notificatios in studnets college app .
+
+
+}
+
+#feature for sending studnets  noticies {
+    sudo codes ..
+
+
+
+}
